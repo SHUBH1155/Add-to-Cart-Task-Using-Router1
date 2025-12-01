@@ -1,0 +1,33 @@
+/* base reset */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background-color: #f4f6f8;
+  color: #222;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* make main content width-limited */
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* responsive tweaks for CartPage grid */
+@media (max-width: 900px) {
+  /* For cart page grid: make it a single column (stack) */
+  .cart-grid, /* if any class used */ 
+  main > div[style*="gridTemplateColumns"] { 
+    grid-template-columns: 1fr !important;
+  }
+
+  /* product image heights in store */
+  img[alt] {
+    max-height: 220px;
+  }
+}
+
+/* small utility */
+a { color: inherit; }
