@@ -1,12 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-/*
-  Store page:
-  - fetch products from Fake Store API
-  - display image, title, price, description (short)
-  - Add to Cart button (if already in cart, show "Remove from Cart")
-  - responsive grid
-*/
+
 
 const Store = ({ addToCart, removeFromCart, isInCart }) => {
   const [products, setProducts] = useState([]);
